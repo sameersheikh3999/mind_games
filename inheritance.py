@@ -17,3 +17,4 @@ print(nums.twoSum([2,7,11,15],9))
 
 
 print("that is all for today huh!")
+print("Today we need to learn something new")
