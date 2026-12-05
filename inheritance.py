@@ -16,6 +16,4 @@ nums=Solution()
 print(nums.twoSum([2,7,11,15],9))
 
 
-print("need to understand data structures right ")
-print("Now, we are getting down to the business")
-print("Now, I feel like I am learning something new everyday that is a blessing for me")
+print("we do all this for contributions")
