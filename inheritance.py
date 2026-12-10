@@ -16,5 +16,4 @@ nums=Solution()
 print(nums.twoSum([2,7,11,15],9))
 
 
-print("I am doing nothing special these days")
-print("I am hoping I can do something these days")
+print("every_day_I_commit_something_and_learn_nothing_or_something_I_dont_comprehend_yet")
