@@ -16,4 +16,4 @@ nums=Solution()
 print(nums.twoSum([2,7,11,15],9))
 
 
-print("every_day_I_commit_something_and_learn_nothing_or_something_I_dont_comprehend_yet")
+print("again now is the day to learn something useful")
