@@ -15,4 +15,4 @@ class Solution:
 nums=Solution()
 print(nums.twoSum([2,7,11,15],9))
 
-print("Now a days I am learning new things")
+print("little tired but would learn something today")
