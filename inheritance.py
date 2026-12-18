@@ -15,4 +15,4 @@ class Solution:
 nums=Solution()
 print(nums.twoSum([2,7,11,15],9))
 
-print("something that everyone wants to do")
+print("lets push everything together")
