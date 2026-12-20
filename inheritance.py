@@ -15,4 +15,4 @@ class Solution:
 nums=Solution()
 print(nums.twoSum([2,7,11,15],9))
 
-print("never forget today")
+print("never forget today n tomorrow")
