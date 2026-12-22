@@ -15,7 +15,4 @@ class Solution:
 nums=Solution()
 print(nums.twoSum([2,7,11,15],9))
 
-print("never forget today n tomorrow")
-print("I need to complete my digital licensce in the first place")
-print("Can two commits have same name?")
-print("Yes they can")
+print("now is the time to do some work")
